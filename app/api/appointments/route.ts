@@ -1,9 +1,20 @@
 import { NextRequest, NextResponse } from "next/server"
 import { supabase } from "@/lib/supabase"
 import { sendAppointmentConfirmation, sendNewAppointmentNotification } from "@/lib/email"
+import { checkRateLimit } from "@/lib/rate-limiter"
 
 export async function POST(req: NextRequest) {
   try {
+    const ip = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "unknown"
+    const { allowed, remaining, resetIn } = checkRateLimit(ip, "appointments")
+
+    if (!allowed) {
+      return NextResponse.json(
+        { error: `Too many requests. Try again in ${Math.ceil(resetIn / 1000)} seconds.` },
+        { status: 429, headers: { "Retry-After": String(Math.ceil(resetIn / 1000)) } }
+      )
+    }
+
     const body = await req.json()
     const { full_name, email, phone, service, date, time_slot, notes } = body
 

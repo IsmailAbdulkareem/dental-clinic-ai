@@ -1,9 +1,20 @@
 import { NextRequest, NextResponse } from "next/server"
 import { supabase } from "@/lib/supabase"
 import { sendContactNotification } from "@/lib/email"
+import { checkRateLimit } from "@/lib/rate-limiter"
 
 export async function POST(req: NextRequest) {
   try {
+    const ip = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "unknown"
+    const { allowed, remaining, resetIn } = checkRateLimit(ip, "contact")
+
+    if (!allowed) {
+      return NextResponse.json(
+        { error: `Too many messages. Try again in ${Math.ceil(resetIn / 1000)} seconds.` },
+        { status: 429, headers: { "Retry-After": String(Math.ceil(resetIn / 1000)) } }
+      )
+    }
+
     const body = await req.json()
     const { name, email, message } = body
 

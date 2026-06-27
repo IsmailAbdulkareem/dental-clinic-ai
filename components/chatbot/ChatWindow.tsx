@@ -1,7 +1,7 @@
 "use client"
 
 import { useState, useRef, useEffect } from "react"
-import { X, Send, SmilePlus } from "lucide-react"
+import { X, Send, SmilePlus, Calendar, CheckCircle } from "lucide-react"
 import { ChatMessage as ChatMessageComponent } from "./ChatMessage"
 import { TypingIndicator } from "./TypingIndicator"
 import { ChatMessage } from "@/types"
@@ -20,6 +20,7 @@ export function ChatWindow({ onClose }: ChatWindowProps) {
   ])
   const [input, setInput] = useState("")
   const [isLoading, setIsLoading] = useState(false)
+  const [lastBooking, setLastBooking] = useState<Record<string, unknown> | null>(null)
   const messagesEndRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
@@ -44,6 +45,10 @@ export function ChatWindow({ onClose }: ChatWindowProps) {
 
       const data = await res.json()
       setMessages((prev) => [...prev, { role: "assistant", content: data.reply }])
+
+      if (data.booking?.success) {
+        setLastBooking(data.booking)
+      }
     } catch {
       setMessages((prev) => [
         ...prev,
@@ -83,6 +88,20 @@ export function ChatWindow({ onClose }: ChatWindowProps) {
         ))}
         {isLoading && <TypingIndicator />}
         <div ref={messagesEndRef} />
+
+        {lastBooking && (
+          <div className="rounded-xl border border-green-200 bg-green-50 p-4 text-sm">
+            <div className="flex items-center gap-2 mb-2">
+              <CheckCircle className="h-5 w-5 text-green-600" />
+              <span className="font-semibold text-green-800">Booking Confirmed!</span>
+            </div>
+            <div className="space-y-1 text-green-700">
+              <p><span className="font-medium">Service:</span> {lastBooking.service as string}</p>
+              <p><span className="font-medium">Date:</span> {lastBooking.date as string}</p>
+              <p><span className="font-medium">Time:</span> {(lastBooking.time_slot as string).charAt(0).toUpperCase() + (lastBooking.time_slot as string).slice(1)}</p>
+            </div>
+          </div>
+        )}
 
         {messages.length === 1 && (
           <div className="flex flex-wrap gap-2 mt-2">
