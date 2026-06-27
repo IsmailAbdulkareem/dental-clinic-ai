@@ -22,7 +22,7 @@ export const SERVICES: Service[] = [
     description: "Comprehensive oral examination with digital X-rays and professional assessment.",
     priceRange: "$50 – $80",
     icon: "Stethoscope",
-    image: "/services/checkup.svg",
+    image: "/services/checkup.png",
   },
   {
     id: "cleaning",
@@ -30,7 +30,7 @@ export const SERVICES: Service[] = [
     description: "Professional scaling and polishing to remove plaque and tartar buildup.",
     priceRange: "$70 – $120",
     icon: "Sparkles",
-    image: "/services/cleaning.svg",
+    image: "/services/cleaning.png",
   },
   {
     id: "whitening",
@@ -38,7 +38,7 @@ export const SERVICES: Service[] = [
     description: "Professional bleaching treatment for a brighter, more confident smile.",
     priceRange: "$200 – $400",
     icon: "Sun",
-    image: "/services/whitening.svg",
+    image: "/services/whitening.png",
   },
   {
     id: "root-canal",
@@ -46,7 +46,7 @@ export const SERVICES: Service[] = [
     description: "Painless root canal therapy to save infected teeth and relieve pain.",
     priceRange: "$300 – $600",
     icon: "HeartPulse",
-    image: "/services/root-canal.svg",
+    image: "/services/root_canal.png",
   },
   {
     id: "braces",
@@ -54,7 +54,7 @@ export const SERVICES: Service[] = [
     description: "Traditional and modern orthodontic solutions for perfectly aligned teeth.",
     priceRange: "$2,000 – $5,000",
     icon: "Smile",
-    image: "/services/braces.svg",
+    image: "/services/braces.png",
   },
   {
     id: "implants",
@@ -62,7 +62,7 @@ export const SERVICES: Service[] = [
     description: "Permanent tooth replacement solutions that look and feel natural.",
     priceRange: "$1,500 – $3,000",
     icon: "Award",
-    image: "/services/implants.svg",
+    image: "/services/implants.png",
   },
   {
     id: "pediatric",
@@ -70,7 +70,7 @@ export const SERVICES: Service[] = [
     description: "Gentle, child-friendly dental care in a warm and welcoming environment.",
     priceRange: "$40 – $100",
     icon: "Baby",
-    image: "/services/pediatric.svg",
+    image: "/services/pediatric.png",
   },
 ]
 
