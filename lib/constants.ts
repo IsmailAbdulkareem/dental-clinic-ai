@@ -85,13 +85,13 @@ export const TEAM: TeamMember[] = [
     name: "Dr. Michael Chen",
     specialization: "Oral Surgery",
     experience: "12 years",
-    image: "/team/doctor-2.svg",
+    image: "/team/doctor-2.png",
   },
   {
     name: "Dr. Emily Rodriguez",
     specialization: "Pediatric Dentistry",
     experience: "10 years",
-    image: "/team/doctor-3.svg",
+    image: "/team/doctor-3.png",
   },
 ]
 
