@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg-cln" x1="0" y1="0" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F0FDF4"/>
+      <stop offset="100%" stop-color="#BBF7D0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="12" fill="url(#bg-cln)"/>
+  <!-- Sparkle teeth -->
+  <ellipse cx="200" cy="140" rx="35" ry="25" fill="white" stroke="#CBD5E1" stroke-width="2"/>
+  <line x1="185" y1="135" x2="185" y2="150" stroke="#CBD5E1" stroke-width="1.5"/>
+  <line x1="195" y1="130" x2="195" y2="155" stroke="#CBD5E1" stroke-width="1.5"/>
+  <line x1="205" y1="130" x2="205" y2="155" stroke="#CBD5E1" stroke-width="1.5"/>
+  <line x1="215" y1="135" x2="215" y2="150" stroke="#CBD5E1" stroke-width="1.5"/>
+  <!-- Sparkle effects -->
+  <g fill="#FBBF24">
+    <polygon points="170,100 173,107 180,107 175,112 176,120 170,115 164,120 165,112 160,107 167,107" transform="scale(0.8) translate(40,20)"/>
+    <polygon points="170,100 173,107 180,107 175,112 176,120 170,115 164,120 165,112 160,107 167,107" transform="scale(0.6) translate(180,-20)"/>
+    <polygon points="170,100 173,107 180,107 175,112 176,120 170,115 164,120 165,112 160,107 167,107" transform="scale(0.7) translate(-30,80)"/>
+  </g>
+  <!-- Toothbrush -->
+  <rect x="80" y="160" width="140" height="6" rx="3" fill="#60A5FA" transform="rotate(-30, 150, 163)"/>
+  <rect x="80" y="160" width="8" height="6" rx="2" fill="#3B82F6" transform="rotate(-30, 150, 163)"/>
+  <rect x="75" y="158" width="8" height="10" rx="2" fill="#3B82F6" opacity="0.5" transform="rotate(-30, 150, 163)"/>
+  <!-- Paste drop -->
+  <ellipse cx="150" cy="145" rx="8" ry="6" fill="#60A5FA" opacity="0.6"/>
+  <!-- Cleaning tool -->
+  <rect x="250" y="170" width="50" height="4" rx="2" fill="#94A3B8" transform="rotate(15, 275, 172)"/>
+  <circle cx="255" cy="168" r="5" fill="#F97316" opacity="0.8" transform="rotate(15, 275, 172)"/>
+  <!-- Gloves -->
+  <ellipse cx="270" cy="200" rx="15" ry="8" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1"/>
+</svg>

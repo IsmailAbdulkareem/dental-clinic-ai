@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg-ped" x1="0" y1="0" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDF2F8"/>
+      <stop offset="100%" stop-color="#FCE4F5"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="12" fill="url(#bg-ped)"/>
+  <!-- Child face -->
+  <circle cx="160" cy="150" r="35" fill="#F5D0B8"/>
+  <!-- Child Hair -->
+  <path d="M125 140 Q135 115 160 112 Q185 115 195 140" fill="#F59E0B"/>
+  <circle cx="140" cy="120" r="6" fill="#F59E0B" opacity="0.8"/>
+  <circle cx="160" cy="115" r="7" fill="#F59E0B" opacity="0.8"/>
+  <circle cx="180" cy="120" r="6" fill="#F59E0B" opacity="0.8"/>
+  <!-- Child eyes -->
+  <circle cx="150" cy="148" r="4" fill="#2C1810"/>
+  <circle cx="170" cy="148" r="4" fill="#2C1810"/>
+  <circle cx="151" cy="147" r="1.5" fill="white"/>
+  <circle cx="171" cy="147" r="1.5" fill="white"/>
+  <!-- Child smile -->
+  <path d="M150 162 Q160 172 170 162" fill="none" stroke="#8B5E3C" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Small tooth (child friendly) -->
+  <path d="M155 100 Q155 88 162 85 Q168 88 168 100 Z" fill="white" stroke="#CBD5E1" stroke-width="1"/>
+  <!-- Dentist -->
+  <circle cx="290" cy="120" r="18" fill="#F5D0B8"/>
+  <rect x="274" y="133" width="32" height="45" rx="4" fill="#EC4899" opacity="0.7"/>
+  <!-- Dentist mask -->
+  <rect x="276" y="122" width="28" height="8" rx="3" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1"/>
+  <!-- Cap on dentist -->
+  <path d="M275 108 Q290 95 305 108" fill="#EC4899"/>
+  <!-- Fun stars -->
+  <g fill="#FBBF24">
+    <polygon points="170,100 173,107 180,107 175,112 176,120 170,115 164,120 165,112 160,107 167,107" transform="scale(0.4) translate(300,130)"/>
+    <polygon points="170,100 173,107 180,107 175,112 176,120 170,115 164,120 165,112 160,107 167,107" transform="scale(0.3) translate(80,160)"/>
+  </g>
+  <!-- Balloon -->
+  <ellipse cx="220" cy="100" rx="15" ry="18" fill="#60A5FA" opacity="0.7"/>
+  <path d="M220 118 L220 130" stroke="#94A3B8" stroke-width="1"/>
+  <!-- Toy -->
+  <circle cx="110" cy="200" r="10" fill="#F97316" opacity="0.6"/>
+  <path d="M110 210 L110 220" stroke="#F97316" stroke-width="2" opacity="0.6"/>
+</svg>
